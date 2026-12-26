@@ -1,0 +1,20 @@
+# review-report.md
+## Item reviewed
+- PR: #1 Add FAQ section to faq.md
+- File: `faq.md`
+- Commit: 788cda4
+- Reviewer: Kexin655
+## Review comment
+> FAQ 的三条内容清楚，也符合项目主题，我检查过没有明显问题，可以合并。
+## Decision
+Accept.
+## Reason
+The FAQ answers are clear, relevant to the project, and consistent with the repository topic. No blocking problems were identified.
+## Response
+I thanked the reviewer and confirmed the decision.
+## Final checks
+- [x] `faq.md` contains 3 answers.
+- [x] The content matches the project topic.
+- [x] The reviewer's comment is recorded in PR #1.
+- [x] `AGENTS.md` is included.
+- [x] Existing guides and links have been checked.
