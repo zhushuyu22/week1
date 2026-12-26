@@ -1,0 +1,28 @@
+# AGENTS.md
+This file explains how AI assistants and collaborators should work on this repository.
+## Project overview
+This repository is for the Technical Writing course. It shows how students can use Doubao to draft, revise, and polish English technical documents.
+## Repository contents
+- `README.md`: introduces the project and links to all documents.
+- `quick-start.md`: explains what users need before starting, the basic steps, and how to know the task is complete.
+- `user-guide.md`: explains how to prepare a task, write a prompt, review a draft, and save revisions.
+- `faq.md`: answers common questions about using Doubao.
+- `review-report.md`: records the review of a pull request, including the reviewer's comment, decision, and final checks.
+- `AGENTS.md`: gives instructions for AI assistants, collaborators, and future contributors.
+- `doubao.analysis.md`: analyzes Doubao's features, strengths, limitations, and suitable uses for this project.
+## Working rules
+1. **Focus on one task in each document.** Do not mix unrelated instructions into the same file.
+2. **Use clear headings, short paragraphs, and consistent terms.** For example, always use “pull request” instead of switching between “PR” and “merge request.”
+3. **Only add required content.** Do not create new issues, pull requests, skills, or extra sections unless the assignment asks for them.
+4. **Check before submitting.** Verify the facts, links, file names, and commit records.
+5. **Write for student users.** Use practical and easy-to-follow language rather than vague or overly technical wording.
+6. **Keep review evidence accurate.** In `review-report.md`, record the real PR number, reviewer comment, decision, and final checks. Do not invent any information.
+## Review checklist
+Before finishing, check each item:
+- [ ] The document answers the question it is supposed to answer.
+- [ ] Every instruction is clear and can be followed step by step.
+- [ ] Every link opens the correct file.
+- [ ] File names and headings match the actual repository.
+- [ ] No evidence, screenshots, or repository files have been invented.
+- [ ] Existing guides, FAQ answers, links, and the required task have been checked.
+- [ ] The final submission contains all required files and information.
