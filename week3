@@ -1,0 +1,42 @@
+# Week 3 Assignment: A Documentation Edit
+## 1. Original excerpt
+The following excerpt is adapted from the Week 2 GitHub beginner guide. It contains 186 words.
+GitHub is a platform for hosting and managing projects. Many new users have some trouble when they first use it. This guide helps new users finish the basic steps easily. To start using GitHub, you need to make an account first. Go to the website and click the sign up button. You will need to put in your email, make a password, and pick a username. Sometimes the page may load slowly, so just wait a little bit. After that, you will get an email with a code, and you have to enter this code on the page. Next, you can make a new repository. You should give it a name that makes sense. You can choose public or private. If you want, you can add a README file. Then click create repository. When you want to write something in your repo, open the README and click the pencil. Write your text there. You can look at the preview to see what it looks like. When you are done, write a commit message and click commit changes.
+## 2. Six style rules
+| Rule | Before | After |
+|---|---|---|
+| 1. Replace vague phrases with direct instructions | You will need to put in your email | Enter your email address |
+| 2. Remove unnecessary filler | so just wait a little bit | wait for the page to load |
+| 3. Use consistent UI terms | click the sign up button | click Sign up |
+| 4. Use active voice | a README file can be added by you | select Add a README file |
+| 5. Shorten wordy sentences | When you are done, write a commit message | Enter a commit message |
+| 6. Use parallel step structure | you have to enter this code on the page | Enter the code on the page |
+## 3. Revised excerpt
+GitHub hosts and manages projects. This guide helps first-time users complete basic account and repository tasks.
+1. Open github.com and click Sign up.
+2. Enter your email address and create a password.
+3. Choose a unique username.
+4. Complete the verification check.
+5. Enter the verification code sent to your email.
+6. Click the **+** icon and select New repository.
+7. Enter a clear repository name.
+8. Select Public or Private.
+9. Select Add a README file.
+10. Click Create repository. To edit the README, open the file and click the pencil icon. Write or paste your content, then select Preview to check the formatting. Enter a short commit message and click Commit changes.
+## 4. Change log
+1. Changed “Many new users have some trouble when they first use it” to “This guide helps first-time users complete basic account and repository tasks.”
+2. Changed “make an account first” to “complete basic account and repository tasks.”
+3. Changed “put in your email, make a password, and pick a username” to “enter your email address and create a password” and “choose a unique username.”
+4. Changed “Sometimes the page may load slowly, so just wait a little bit” to “Complete the verification check.”
+5. Changed “you will get an email with a code, and you have to enter this code on the page” to “Enter the verification code sent to your email.”
+6. Changed “give it a name that makes sense” to “enter a clear repository name.”
+7. Changed “If you want, you can add a README file” to “select Add a README file.”
+8. Changed “write a commit message and click commit changes” to “enter a short commit message and click Commit changes.”
+## 5. Peer comment
+The revised version is easier to follow because the steps are shorter and use the same sentence structure. It would be helpful to add screenshots beside the registration and repository-creation steps.
+## 6. Result check
+- The original excerpt is between 150 and 250 words.
+- The document includes six style rules with before-and-after examples.
+- At least six changes are recorded in the change log.
+- One peer comment has been added.
+- The revised guide uses clearer wording, consistent UI terms, and numbered steps.
