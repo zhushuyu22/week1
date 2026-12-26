@@ -1,0 +1,38 @@
+# Week 2 Assignment: GitHub Registration and Basic Operation Guide
+## 1. Introduction
+This document records the process of registering a GitHub account and completing basic operations on the web version. It is written for beginners who use GitHub for the first time. The guide covers account registration, repository creation, file editing and commit operations.
+## 2. Preparation
+- A stable internet connection
+- An available email address
+- A modern web browser, such as Chrome or Safari
+## 3. Account Registration
+1. Open the official website `https://github.com` in the browser.
+2. Click the **Sign up** button on the homepage.
+3. Enter your email address and click **Continue**.
+4. Set a secure password for the account.
+5. Choose a unique username. This name will appear on your profile and repository links.
+6. Decide whether to receive product updates by email, then continue.
+7. Complete the verification puzzle to prove that you are not a robot.
+8. GitHub will send a verification code to your email. Enter the code on the page.
+## 4. Create a New Repository
+1. Click the **+** icon in the upper right corner of the page.
+2. Select **New repository**.
+3. Enter a repository name. Use short and clear words.
+4. Choose whether the repository is **Public** or **Private**.
+5. Check **Add a README file** to create a description file.
+6. Click **Create repository** to finish.
+## 5. Edit and Save Files
+1. Enter the target repository and open the `README.md` file.
+2. Click the pencil icon to enter edit mode.
+3. Type or paste the content in Markdown format.
+4. Switch to the **Preview** tab to check the display effect.
+5. Click **Commit changes** when the content is ready.
+6. Write a short commit message to describe the change.
+7. Choose to commit directly to the main branch, then confirm.
+## 6. Basic Operation Notes
+- The username cannot contain special characters, and it should be easy to remember.
+- Keep the email verified, or some functions may be limited.
+- A commit message should be concise and describe what has been changed.
+- Files use Markdown syntax, so headings, lists and bold text can be marked with simple symbols.
+## 7. Summary
+GitHub registration and basic operations are not complicated. After creating an account, users can create repositories, edit documents and save changes directly in the browser. This process provides a basic foundation for later learning of branches, pull requests and collaborative work.
