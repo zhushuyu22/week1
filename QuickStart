@@ -1,0 +1,18 @@
+# Quick-Start.md
+## Quick Start
+This project uses Doubao to help students write and revise technical documentation. Follow these steps to get your first successful output.
+## Prerequisites
+Make sure you have prepared the following before starting:
+- Access to Doubao web or app
+- A draft text of your technical document
+- Clear requirements for your writing task
+## Steps
+1. Open Doubao and describe your documentation task clearly.
+2. Paste your draft text into the chat box.
+3. Send your requirements: tone, word limit, style rules.
+4. Review the returned result and adjust it if needed.
+## Verify success
+You are successful if you get a revised, readable technical draft that matches your rules.
+## Common issue
+- **Issue:** The output is too long or informal. **Solution:** Restate your style and length requirements in the prompt.
+- **Issue:** The result does not match technical writing standards. **Solution:** Add specific technical writing rules to your instruction.
