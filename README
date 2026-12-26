@@ -1,0 +1,9 @@
+# README.md
+## Doubao Technical Writing Project
+This repository contains practical documentation for using Doubao to support technical writing tasks. It is created for the Technical Writing course.
+## About Doubao
+Doubao is an AI assistant developed by ByteDance. It can help users brainstorm ideas, draft, revise, and polish English technical documents. It supports everyday writing workflows through web and app interfaces.
+## Documents
+- [quick-start.md](quick-start.md): Quick tutorial for new users
+- [user-guide.md](user-guide.md): Detailed guide for preparing prompts, reviewing responses, and saving work
+- [faq.md](faq.md): Answers to common questions
